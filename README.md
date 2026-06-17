@@ -1,1 +1,1 @@
-## end to end machine learning with using python project 
+## end to end machine learning project 
