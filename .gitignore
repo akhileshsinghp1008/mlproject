@@ -1,6 +1,7 @@
 venv/
 __pycache__/
 *.pyc
+<<<<<<< HEAD
 *.pyo
 *.pyd
 *.egg-info/
@@ -8,3 +9,4 @@ dist/
 build/
 .env
 .ipynb_checkpoints/
+
